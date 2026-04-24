@@ -5,6 +5,10 @@
     font-size: 1.5rem;
 }
 
+.rodape > address {
+    font-style: normal;
+}
+
 .rodape .rodape__nav--lista {
     display: flex;
     justify-content: center;
