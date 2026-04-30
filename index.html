@@ -26,7 +26,7 @@
     <body>
         <header class="cabecalho">
             <nav class="cabecalho__nav">
-                <a href="#">
+                <a href="#" aria-label="Página da Calmaria Spa.">
                     <img class="cabecalho__nav--logo" src="./assets/logo.png" alt="Logo da Calmaria Spa.">
                 </a>
                 <span class="cabecalho__nav--line"></span>
@@ -65,7 +65,8 @@
                         <h2 class="container__secao--conteudo--textos-titulo">Tecnologia e natureza no seu relaxamento</h2>
                         <p class="container__secao--conteudo--textos-infos">Equipamentos de ponta, produtos certificados e
                             uma equipe qualificada te ajudam a se livrar do stress com equilíbrio e tranquilidade.</p>
-                        <object tabindex="-1" data="./assets/separador-direita.svg" type="image/svg+xml"></object>
+                        <object tabindex="-1" data="./assets/separador-direita.svg" type="image/svg+xml"
+                            aria-hidden="true"></object>
                     </div>
                 </article>
 
@@ -74,7 +75,8 @@
                         <h2 class="container__secao--conteudo--textos-titulo">Elevando o seu bem-estar</h2>
                         <p class="container__secao--conteudo--textos-infos">Cada visita é uma jornada. Não importa a sua
                             rotina, aqui você encontra seu paraíso particular.</p>
-                        <object tabindex="-1" data="./assets/separador-esquerda.svg" type="image/svg+xml"></object>
+                        <object tabindex="-1" data="./assets/separador-esquerda.svg" type="image/svg+xml"
+                            aria-hidden="true"></object>
                     </div>
                     <div>
                         <img
@@ -145,7 +147,7 @@
                 </div>
                 <form action="." id="container__contato--form" class="container__contato--form">
                     <div class="container__contato--form-conteudo">
-                        <h5 class="container__contato--form-conteudo-titulo">Entre em contato</h5>
+                        <h5 id="titulo-contato" class="container__contato--form-conteudo-titulo">Entre em contato</h5>
                         <p class="container__contato--form-conteudo-texto">Reserve seu horário, tire dúvidas ou proponha
                             sugestões, nosso
                             canal é aberto para
@@ -179,20 +181,20 @@
                             required
                         >
 
-                        <fieldset>
+                        <fieldset aria-labelledby="titulo-contato">
                             <legend class="container__contato--inputs--titulo">Prefere contato por:</legend>
 
                             <div class="container__contato--inputs--div">
                                 <div>
-                                    <input type="radio" id="container__contato--inputs--div__ligacao" name="ligacao">
+                                    <input type="radio" id="container__contato--inputs--div__ligacao" name="contato">
                                     <label for="container__contato--inputs--div__ligacao">Ligação</label>
                                 </div>
                                 <div>
-                                    <input type="radio" id="container__contato--inputs--div__whatsapp" name="whatsapp">
+                                    <input type="radio" id="container__contato--inputs--div__whatsapp" name="contato">
                                     <label for="container__contato--inputs--div__whatsapp">WhatsApp</label>
                                 </div>
                                 <div>
-                                    <input type="radio" id="container__contato--inputs--div__email" name="email">
+                                    <input type="radio" id="container__contato--inputs--div__email" name="contato">
                                     <label for="container__contato--inputs--div__email">Email</label>
                                 </div>
                             </div>
@@ -217,9 +219,17 @@
             <address>
                 Acesse nossas redes:<br>
                 <ul class="rodape__nav--lista">
-                    <li><a href="#" class="rodape__nav--lista--whatsapp" title="WhatsApp"></a></li>
-                    <li><a href="#" class="rodape__nav--lista--instagram" title="Instagram"></a></li>
-                    <li><a href="#" class="rodape__nav--lista--tiktok" title="TikTok"></a></li>
+                    <li>
+                        <a href="#" class="rodape__nav--lista--whatsapp" aria-label="WhatsApp da Calmaria Spa."></a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="rodape__nav--lista--instagram" aria-label="Instagram da Calmaria Spa."></a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="rodape__nav--lista--tiktok" aria-label="TikTok da Calmaria Spa."></a>
+                    </li>
                 </ul>
                 <small>Desenvolvido por Alura. Projeto fictício sem fins comerciais.</small>
             </address>
